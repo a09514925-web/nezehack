@@ -1,0 +1,15 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091" },
+  "id": "nezevisual.nezehack",
+  "name": "NezeHack",
+  "version": "v1.0.0",
+  "developer": "NezeVisual",
+  "description": "Mod menu with AI auto deco",
+  "settings": {
+    "api-url": { "type": "string", "name": "AI API URL", "default": "https://api.openai.com/v1/chat/completions" },
+    "api-key": { "type": "string", "name": "AI API key", "default": "" },
+    "model": { "type": "string", "name": "AI model", "default": "gpt-4o-mini" },
+    "deco-ids": { "type": "string", "name": "Deco object IDs", "default": "15,16,17,18,19,20,21,41" }
+  }
+}
